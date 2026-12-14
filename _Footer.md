@@ -1,0 +1,1 @@
+提示词润色 `dsh-prompt-polish` v1.0.0 · © 2026 lxy0714 · [源码仓库](https://github.com/lxy0714/dsh-prompt-polish) · [MIT 许可证](https://github.com/lxy0714/dsh-prompt-polish/blob/main/LICENSE) · [README](https://github.com/lxy0714/dsh-prompt-polish#readme)
