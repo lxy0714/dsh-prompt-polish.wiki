@@ -44,10 +44,13 @@
 |---|---|---|
 | [安装与升级](Installation-and-Upgrade) | 三种安装方式、Release 附件与校验、启用确认、升级/回滚/卸载、配置位置 | 第一次安装、升级的人 |
 | [功能指南](Feature-Guide) | 面板结构、改动对比、5 档强度、6 种玩法、三档对比、历史、撤销/恢复/重新润色、快捷键 | 所有用户 |
+| [实战手册](Prompt-Playbook) | 输入六要素、12 个常见使用场景的玩法与强度推荐、示意示例、迭代与审阅技巧、`styleNote` 与安全提示 | 想写出更好提示词的人 |
 | [设置与模型](Settings-and-Models) | 设置页逐项说明、模型解析优先级、模型列表从哪来、长期偏好、持久化 | 想调默认行为的人 |
 | [设计笔记](Design-Notes) | 为什么从居中大弹窗改成锚定浮层；布局层次、状态、色彩、可改进点 | 对 UI/UX 或二次开发感兴趣的人 |
 | [架构说明](Architecture) | Host / Client 两半如何协作、文件职责、请求时序、配置、样式、插槽、错误边界 | 开发者、审计者 |
 | [HTTP 接口参考](API-Reference) | `/_dsh/prompt-polish/*` 路由、请求/响应示例、错误码、校验规则 | 排查问题、做集成的人 |
+| [界面文案与配置字段参考](UI-Strings-Reference) | `S.zh` / `S.en` 全量文案 key、动态文案、配置字段/默认值/读写时机、错误码与 `errorText` 映射、改文案步骤 | 做本地化、改文案、排障的人 |
+| [版本记录与后续路线](Release-History-and-Roadmap) | 真实提交时间线与 v1.0.0 发布/安装索引、已实现与已知限制、明确标为建议的改进方向和设想路线图 | 维护者、关注项目演进的人 |
 | [安全与边界](Security-and-Boundaries) | 数据发往哪里、本机日志、同源防护、采用替换草稿的影响、成本与隐私注意 | 所有人，尤其重视隐私的人 |
 | [开发与验证](Development-and-Testing) | 仓库结构、本地语法检查、已验证内容、如何新增玩法/强度、发布 TGZ 与 Release 流程 | 贡献者、维护者 |
 | [故障排查与 FAQ](Troubleshooting-and-FAQ) | 按钮不显示、模型报错、超时、历史丢失、成本疑问等常见问题 | 遇到问题的人 |
@@ -57,11 +60,17 @@
 **只想用起来**
 [安装与升级](Installation-and-Upgrade) → [功能指南](Feature-Guide) → [故障排查与 FAQ](Troubleshooting-and-FAQ)
 
+**想写出更好提示词**
+[功能指南](Feature-Guide) → [实战手册](Prompt-Playbook) → [安全与边界](Security-and-Boundaries)
+
 **想把它调成自己的习惯**
 [功能指南](Feature-Guide) → [设置与模型](Settings-and-Models) → [设计笔记](Design-Notes)
 
 **想读代码或改代码**
 [架构说明](Architecture) → [HTTP 接口参考](API-Reference) → [开发与验证](Development-and-Testing)
+
+**想维护、改文案或了解版本**
+[版本记录与后续路线](Release-History-and-Roadmap) → [界面文案与配置字段参考](UI-Strings-Reference) → [开发与验证](Development-and-Testing)
 
 ## 项目状态与链接
 
@@ -69,7 +78,7 @@
 - **已实测环境**：DSH `0.3.0-rc.1`，桌面端；实测模型 `dp / deepseek-v4.1-flash`
 - **实测过的真实界面流程**：输入草稿 → 点润色 → 改动对比 → 切到结果 → 生成三档对比 → 采用替换草稿；发布前还以隔离 profile 实测了 TGZ 与 GitHub 标签两种 CLI 安装
 - **代码/运行时**：纯 JavaScript，无第三方运行时依赖、无编译步骤；`package.json` 声明 `engines.node >= 24.9.0`
-- **许可证**：[MIT](LICENSE)
+- **许可证**：[MIT 许可证](https://github.com/lxy0714/dsh-prompt-polish/blob/main/LICENSE)
 - **源码**：<https://github.com/lxy0714/dsh-prompt-polish>
 - **下载**：[Releases v1.0.0](https://github.com/lxy0714/dsh-prompt-polish/releases/tag/v1.0.0)
 - **反馈**：[Issues](https://github.com/lxy0714/dsh-prompt-polish/issues)
